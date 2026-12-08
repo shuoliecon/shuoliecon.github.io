@@ -70,7 +70,7 @@ heading: Curriculum Vitae
 
 ## Conferences and Talks
 
-**2026**: 5th Asian Economic Development Conference (The Hong Kong University of Science and Technology); CCER Summer Institute (Peking University); Chinese Economists Society China Annual Conference (Southwestern University of Finance and Economics); China Annual Conference on Science and Technology Finance.
+**2026**: 5th Asian Economic Development Conference (The Hong Kong University of Science and Technology); CCER Summer Institute (Peking University); Chinese Economists Society China Annual Conference (Southwestern University of Finance and Economics); China Annual Conference on Science and Technology Finance (University of Science and Technology of China).
 
 **2025**: 2nd Conference on Development and Governance (The Chinese University of Hong Kong, Shenzhen); CCER Summer Institute (Peking University); 6th Workshop on Resource Security and Economic Sciences and 2nd Xiamen University–University of Montpellier Joint Workshop on Environmental and Behavioral/Experimental Economics (Xiamen University); 4th Annual Conference of the Chinese Association of Environmental and Resource Economists and SUFE Forum on Environmental and Resource Economics (Shanghai University of Finance and Economics); Workshop on New Quality Productive Forces in Energy and High-Quality Development (Renmin University of China); China Education Finance Youth Forum (Peking University); CARD Forum on Agriculture, Rural Areas and Farmers (Zhejiang University); Young Scholars Forum on Public Finance and Taxation (Xiamen University).
 
