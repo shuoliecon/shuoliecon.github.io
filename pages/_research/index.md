@@ -46,6 +46,12 @@ title: 学术研究
 <li><span class="site-pubs__title">Regulating Air Pollution with Transboundary Spillovers: An Empirical Investigation using PM<sub>2.5</sub> Data from China</span><br/>
 与<a href="https://www.guojunhe.com/">何国俊</a>、<a href="https://www.fangyuanpeng.com/home">彭方园</a>合作</li>
 
+<li><span class="site-pubs__title" lang="en">Mandated but Unreported: Evidence from Environmental Disclosure in China</span><br/>
+与 Yinuo Chen、Tenghui Wang 合作
+<ul class="site-pubs__notes">
+<li>第十届中国财务与会计学术年会优秀论文奖，2026年</li>
+</ul></li>
+
 <li><span class="site-pubs__title">Environmental Health Benefits of Public Infrastructure: Evidence from Tap Water and Water Pollution in China</span><br/>
 与<a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">徐晋涛</a>、<a href="https://dingma-econ.github.io/">马丁</a>合作
 <ul class="site-pubs__notes">
@@ -54,7 +60,7 @@ title: 学术研究
 </ul></li>
 
 <li><span class="site-pubs__title">When Weather Swings: Re-examining the Effect of Temperature on Mortality Risk</span><br/>
-与魏宇航、<a href="https://sites.google.com/view/fanxia/bio">夏凡</a>合作
+与<a href="https://dingma-econ.github.io/">马丁</a>、魏宇航、<a href="https://sites.google.com/view/fanxia/bio">夏凡</a>、<a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">徐晋涛</a>合作
 <ul class="site-pubs__notes">
 <li>第四届华西“医疗管理与政策前沿”青年学者论坛（四川大学）一等奖，2025年</li>
 </ul></li>
@@ -62,8 +68,20 @@ title: 学术研究
 <li><span class="site-pubs__title">Temperature-Dissolved Oxygen Relationship Challenges Water Quality Management Under Climate Change</span><br/>
 与<a href="https://dingma-econ.github.io/">马丁</a>、<a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">徐晋涛</a>合作</li>
 
+<li><span class="site-pubs__title" lang="en">Heat and the quality of high-stakes economic decisions: Evidence from college applications in China</span><br/>
+与<a href="https://sites.google.com/view/lekang">康乐</a>、<a href="https://www.xichenecon.com/home">息晨</a>、<a href="https://pengzhang.weebly.com/">张鹏</a>合作</li>
+
 <li><span class="site-pubs__title">Aquatic Product Intake and The Incidence of Chronic Diseases</span><br/>
 与<a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">徐晋涛</a>合作</li>
+
+<li><span class="site-pubs__title">科技型中小企业创新融资的风险分担机制：失败内生性、保险层级与组合化保障</span><br/>
+与<a href="https://econ.fudan.edu.cn/info/1028/14248.htm">陈诗一</a>、梁滨诚合作
+<ul class="site-pubs__notes">
+<li>中国科技金融学术年会最佳论文奖（二等奖），2026年</li>
+</ul></li>
+
+<li><span class="site-pubs__title">社会保障的市场补充及其覆盖边界——来自中国多层次医疗保障体系的证据</span><br/>
+与<a href="http://xianxu-econ.com/">许闲</a>、李采隆合作（本人为通讯作者）</li>
 </ol>
 
 ## 中文论文

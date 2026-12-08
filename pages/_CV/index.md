@@ -19,6 +19,8 @@ title: 个人简介
 ## 荣誉奖励
 
 - 上海市白玉兰人才计划青年项目，2026年
+- 中国科技金融学术年会最佳论文奖（二等奖），2026年
+- 第十届中国财务与会计学术年会优秀论文奖，2026年
 - 第四届华西“医疗管理与政策前沿”青年学者论坛一等奖，2025年
 - 第八届“HEOA卫生政策与经济博士生论坛”二等奖及最佳海报奖，2025年
 - “2024-2025年度中国教育财政青年论坛”最佳论文展示奖，2025年
@@ -38,6 +40,10 @@ title: 个人简介
 
 ## 教学
 
+### 复旦大学
+
+- 《绿色金融》（国际金融学院），与[李志青](https://econ.fudan.edu.cn/sdpzw-con.jsp?urltype=news.NewsContentUrl&wbtreeid=1658&wbnewsid=14145)联合授课，2027年春季学期
+
 ### 香港大学
 
 - 《Applied Econometrics》（[何国俊教授](https://www.guojunhe.com/)），博士生核心课助教，2023年春季学期、2024年春季学期
@@ -56,7 +62,7 @@ title: 个人简介
 
 ## 学术会议
 
-**2026**：5th Asian Economic Development Conference（香港科技大学）；CCER Summer Institute（北京大学）；Chinese Economists Society China Annual Conference（西南财经大学）。
+**2026**：5th Asian Economic Development Conference（香港科技大学）；CCER Summer Institute（北京大学）；Chinese Economists Society China Annual Conference（西南财经大学）；中国科技金融学术年会。
 
 **2025**：2nd Conference on Development and Governance（香港中文大学（深圳））；CCER Summer Institute（北京大学）；第六届资源安全与经济科学研讨会暨第二届厦门大学—蒙彼利埃大学环境经济与行为实验研讨会（厦门大学）；华人环境与资源经济学家协会第四届年会暨上财环境与资源经济学论坛（上海财经大学）；能源新质生产力与高质量发展研讨会（中国人民大学）；中国教育财政研究青年学者论坛（北京大学）；卡特三农论坛（浙江大学）；财税青年学者论坛（厦门大学）。
 

@@ -27,6 +27,8 @@ heading: Curriculum Vitae
 ## Fellowships and Awards
 
 - Shanghai Magnolia Talent Program (Youth Track), 2026
+- Best Paper Award (Second Prize), China Annual Conference on Science and Technology Finance, 2026
+- Outstanding Paper Award, 10th China Finance and Accounting Annual Conference, 2026
 - Best Paper Award (the First Prize), The 4th Huaxi Medical Management and Policy Frontier Young Scholars Academic Conference (Sichuan University), 2025
 - Best Paper Award (the Second Prize) and the Best Poster Award, The 8th HEOA Doctoral Forum on Health Policy and Economics (Sichuan University), 2025
 - Best Presentation Award, China Education Finance Youth Forum (Peking University), 2025
@@ -46,6 +48,10 @@ heading: Curriculum Vitae
 
 ## Teaching
 
+### Fudan University
+
+- Co-instructor with [Zhiqing Li](https://econ.fudan.edu.cn/sdpzw-con.jsp?urltype=news.NewsContentUrl&wbtreeid=1658&wbnewsid=14145), Green Finance (International School of Finance), Spring 2027
+
 ### The University of Hong Kong
 
 - TA to [Prof. Guojun He](https://www.guojunhe.com/), Applied Econometrics (Ph.D. core), Spring 2023, Spring 2024
@@ -64,7 +70,7 @@ heading: Curriculum Vitae
 
 ## Conferences and Talks
 
-**2026**: 5th Asian Economic Development Conference (The Hong Kong University of Science and Technology); CCER Summer Institute (Peking University); Chinese Economists Society China Annual Conference (Southwestern University of Finance and Economics).
+**2026**: 5th Asian Economic Development Conference (The Hong Kong University of Science and Technology); CCER Summer Institute (Peking University); Chinese Economists Society China Annual Conference (Southwestern University of Finance and Economics); China Annual Conference on Science and Technology Finance.
 
 **2025**: 2nd Conference on Development and Governance (The Chinese University of Hong Kong, Shenzhen); CCER Summer Institute (Peking University); 6th Workshop on Resource Security and Economic Sciences and 2nd Xiamen University–University of Montpellier Joint Workshop on Environmental and Behavioral/Experimental Economics (Xiamen University); 4th Annual Conference of the Chinese Association of Environmental and Resource Economists and SUFE Forum on Environmental and Resource Economics (Shanghai University of Finance and Economics); Workshop on New Quality Productive Forces in Energy and High-Quality Development (Renmin University of China); China Education Finance Youth Forum (Peking University); CARD Forum on Agriculture, Rural Areas and Farmers (Zhejiang University); Young Scholars Forum on Public Finance and Taxation (Xiamen University).
 
