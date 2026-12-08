@@ -46,12 +46,6 @@ with <a href="https://www.guojunhe.com/">Guojun He</a></li>
 <li><span class="site-pubs__title">Regulating Air Pollution with Transboundary Spillovers: An Empirical Investigation using PM<sub>2.5</sub> Data from China</span><br/>
 with <a href="https://www.guojunhe.com/">Guojun He</a> and <a href="https://www.fangyuanpeng.com/home">Fangyuan Peng</a></li>
 
-<li><span class="site-pubs__title">Mandated but Unreported: Evidence from Environmental Disclosure in China</span><br/>
-with Yinuo Chen and Tenghui Wang
-<ul class="site-pubs__notes">
-<li>Outstanding Paper Award, 10th China Finance and Accounting Annual Conference, 2026</li>
-</ul></li>
-
 <li><span class="site-pubs__title">Environmental Health Benefits of Public Infrastructure: Evidence from Tap Water and Water Pollution in China</span><br/>
 with <a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">Jintao Xu</a> and <a href="https://dingma-econ.github.io/">Ding Ma</a>
 <ul class="site-pubs__notes">
@@ -63,6 +57,12 @@ with <a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">Jintao Xu
 with <a href="https://dingma-econ.github.io/">Ding Ma</a>, Yuhang Wei, <a href="https://sites.google.com/view/fanxia/bio">Fan Xia</a>, and <a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">Jintao Xu</a>
 <ul class="site-pubs__notes">
 <li>Best Paper Award (the First Prize), The 4th Huaxi Medical Management and Policy Frontier Young Scholars Academic Conference (Sichuan University), 2025</li>
+</ul></li>
+
+<li><span class="site-pubs__title">Mandated but Unreported: Evidence from Environmental Disclosure in China</span><br/>
+with Yinuo Chen and <a href="https://sites.google.com/view/tenghuiwang/home">Tenghui Wang</a>
+<ul class="site-pubs__notes">
+<li>Outstanding Paper Award, 10th China Finance and Accounting Annual Conference (Tsinghua University), 2026</li>
 </ul></li>
 
 <li><span class="site-pubs__title">Temperature-Dissolved Oxygen Relationship Challenges Water Quality Management Under Climate Change</span><br/>
@@ -78,7 +78,7 @@ with <a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">Jintao Xu
 <span lang="zh">科技型中小企业创新融资的风险分担机制：失败内生性、保险层级与组合化保障</span><br/>
 with <a href="https://econ.fudan.edu.cn/info/1028/14248.htm">Shiyi Chen</a> and Bincheng Liang
 <ul class="site-pubs__notes">
-<li>Best Paper Award (Second Prize), China Annual Conference on Science and Technology Finance, 2026</li>
+<li>Best Paper Award (Second Prize), China Annual Conference on Science and Technology Finance (University of Science and Technology of China), 2026</li>
 </ul></li>
 
 <li><span class="site-pubs__title">Market-Based Supplements to Social Security and Their Coverage Limits: Evidence from China’s Multi-Tiered Health Insurance System</span><br/>
