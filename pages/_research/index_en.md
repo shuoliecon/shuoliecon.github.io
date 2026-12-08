@@ -71,9 +71,6 @@ with <a href="https://dingma-econ.github.io/">Ding Ma</a> and <a href="https://e
 <li><span class="site-pubs__title">Heat and the quality of high-stakes economic decisions: Evidence from college applications in China</span><br/>
 with <a href="https://sites.google.com/view/lekang">Le Kang</a>, <a href="https://www.xichenecon.com/home">Chen Xi</a>, and <a href="https://pengzhang.weebly.com/">Peng Zhang</a></li>
 
-<li><span class="site-pubs__title">Aquatic Product Intake and The Incidence of Chronic Diseases</span><br/>
-with <a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">Jintao Xu</a></li>
-
 <li><span class="site-pubs__title">Risk Sharing in Innovation Financing for Technology-Based SMEs: Endogenous Failure, Insurance Layers, and Portfolio-Based Coverage</span><br/>
 <span lang="zh">科技型中小企业创新融资的风险分担机制：失败内生性、保险层级与组合化保障</span><br/>
 with <a href="https://econ.fudan.edu.cn/info/1028/14248.htm">Shiyi Chen</a> and Bincheng Liang

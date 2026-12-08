@@ -71,9 +71,6 @@ title: 学术研究
 <li><span class="site-pubs__title" lang="en">Heat and the quality of high-stakes economic decisions: Evidence from college applications in China</span><br/>
 与<a href="https://sites.google.com/view/lekang">康乐</a>、<a href="https://www.xichenecon.com/home">息晨</a>、<a href="https://pengzhang.weebly.com/">张鹏</a>合作</li>
 
-<li><span class="site-pubs__title">Aquatic Product Intake and The Incidence of Chronic Diseases</span><br/>
-与<a href="https://en.nsd.pku.edu.cn/faculty/fulltime/x/239550.htm">徐晋涛</a>合作</li>
-
 <li><span class="site-pubs__title">科技型中小企业创新融资的风险分担机制：失败内生性、保险层级与组合化保障</span><br/>
 与<a href="https://econ.fudan.edu.cn/info/1028/14248.htm">陈诗一</a>、梁滨诚合作
 <ul class="site-pubs__notes">
